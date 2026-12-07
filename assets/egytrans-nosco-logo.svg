@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <rect width="800" height="200" fill="#ffffff"/>
+  <text x="12" y="128" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="128" textLength="640" lengthAdjust="spacingAndGlyphs"><tspan fill="#0b2f8a">EGY</tspan><tspan fill="#109a4a">TRANS</tspan></text>
+  <polygon points="676,30 726,30 784,82 726,134 676,134 734,82" fill="#109a4a"/>
+  <polygon points="676,30 726,30 784,82 734,82" fill="#0c7d3c"/>
+  <text x="16" y="182" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="38" fill="#0b2f8a" textLength="372" lengthAdjust="spacingAndGlyphs">EGYTRANS NOSCO</text>
+</svg>
